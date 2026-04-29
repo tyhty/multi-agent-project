@@ -1,0 +1,50 @@
+From: "微信支付安全中心" <security@wechatpay-fake.com>
+To: user@example.com
+Subject: 您的微信支付账户存在安全风险，需立即验证！
+Date: 2024-01-15 14:30:00
+Content-Type: text/html; charset=UTF-8
+
+<html>
+<body style="font-family: Arial, sans-serif;">
+    <div style="max-width: 600px; margin: 0 auto; border: 1px solid #ddd; padding: 20px;">
+        <div style="text-align: center;">
+            <img src="https://fake-wechatpay.com/logo.png" alt="微信支付" style="width: 120px;">
+            <h2 style="color: #1aad19;">微信支付安全中心</h2>
+        </div>
+        
+        <div style="margin-top: 20px; padding: 15px; background-color: #f8f8f8; border-left: 4px solid #ff4757;">
+            <p style="color: #e74c3c; font-weight: bold;">⚠️ 安全警告：您的微信支付账户存在异常登录记录！</p>
+            <p>我们检测到您的微信支付账户在2024-01-15 14:25:33于异地（上海市）登录，IP地址：112.74.201.XXX</p>
+            <p style="color: #e74c3c;">为保障您的账户安全，请在24小时内完成身份验证，否则您的账户将被暂时冻结！</p>
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <p>尊敬的微信支付用户：</p>
+            <p>为了保护您的账户安全，我们需要您验证以下信息：</p>
+            <ol>
+                <li>微信支付密码</li>
+                <li>绑定手机号码</li>
+                <li>身份证号后6位</li>
+                <li>银行卡号后4位</li>
+            </ol>
+            
+            <div style="text-align: center; margin: 30px 0;">
+                <a href="http://wechatpay-verification-fake.com/secure/login?token=123456" 
+                   style="background-color: #1aad19; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold;">
+                    立即验证身份
+                </a>
+            </div>
+            
+            <p style="font-size: 12px; color: #666;">
+                注意：验证链接将在1小时后失效，请尽快完成验证。<br>
+                如非本人操作，请立即点击上方链接修改密码并联系客服。
+            </p>
+        </div>
+        
+        <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; font-size: 12px; color: #999;">
+            <p>微信支付安全中心 版权所有 © 2024</p>
+            <p>这是一封自动发送的安全通知，请勿直接回复。</p>
+        </div>
+    </div>
+</body>
+</html>

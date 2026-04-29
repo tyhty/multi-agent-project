@@ -1,0 +1,13 @@
+Flask
+flask-wtf
+email-validator
+python-dotenv
+openai
+torch
+transformers
+scikit-learn
+pandas
+numpy
+chardet
+beautifulsoup4
+requests
